@@ -2,7 +2,7 @@ No Tree Punching adds a few new blocks and items aimed at getting you through th
 
 ### Blocks
 * Loose Rocks
-* Firepit
+* [Firepit](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Fire-Pit)
 
 ### Cobblestone Varieties
 * (Vanilla) Granite, Andesite and Diorite
@@ -20,4 +20,4 @@ No Tree Punching adds a few new blocks and items aimed at getting you through th
 * Plant Fibers
 * Plant String
 * Rocks (all stone types)
-* Flint Shard
+* [Flint Shards](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Flint-Shards)
