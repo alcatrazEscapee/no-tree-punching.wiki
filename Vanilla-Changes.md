@@ -4,6 +4,7 @@ When breaking blocks with your fists, or the incorrect tool, blocks will take sl
 * pickaxe = 8x
 * axe = 5x
 * shovel / default modifier = 3x
+
 There are exceptions to this rule. Leaves, gravel, and rocks will always drop when broken with your hands. Also, any block can be set to override this feature via the config setting `BREAKABLE`.
 
 ### Changed Block Drops
