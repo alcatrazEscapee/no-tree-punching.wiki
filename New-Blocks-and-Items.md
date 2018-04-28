@@ -1,0 +1,23 @@
+No Tree Punching adds a few new blocks and items aimed at getting you through the early game.
+
+### Blocks
+* Loose Rocks
+* Firepit
+
+### Cobblestone Varieties
+* (Vanilla) Granite, Andesite and Diorite
+* (Rustic) Slate
+* (Quark) Marble and Limestone
+
+### Tools
+* Knives (Flint and Metal)
+* Mattocks (Metal only)
+* Saws (Metal only)
+* Crude Axe, Knife, Shovel, Pick (Flint)
+* Firestarter
+
+### Items
+* Plant Fibers
+* Plant String
+* Rocks (all stone types)
+* Flint Shard
