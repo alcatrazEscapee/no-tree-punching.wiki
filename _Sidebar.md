@@ -1,7 +1,7 @@
 ### [Home](https://github.com/alcatrazEscapee/no-tree-punching/wiki)
 
-[Vanilla Changes](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Vanilla-Changes)
+### [Vanilla Changes](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Vanilla-Changes)
 
-[New Blocks and Items](https://github.com/alcatrazEscapee/no-tree-punching/wiki/New-Blocks-and-Items)
+### [New Blocks and Items](https://github.com/alcatrazEscapee/no-tree-punching/wiki/New-Blocks-and-Items)
 * [Flint Shards](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Flint-Shards)
 
