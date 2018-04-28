@@ -2,7 +2,7 @@ No Tree Punching adds a few new blocks and items aimed at getting you through th
 
 ### Blocks
 * Loose Rocks
-* [Fire pit](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Fire-Pit)
+* [Fire pit](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Fire-pit-and-Fire-starter)
 
 ### Cobblestone Varieties
 * (Vanilla) Granite, Andesite and Diorite
@@ -14,7 +14,7 @@ No Tree Punching adds a few new blocks and items aimed at getting you through th
 * Mattocks (Metal only)
 * Saws (Metal only)
 * Crude Axe, Knife, Shovel, Pick (Flint)
-* [Fire starter](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Fire-Pit)
+* [Fire starter](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Fire-pit-and-Fire-starter)
 
 ### Items
 * Plant Fibers
