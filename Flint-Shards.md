@@ -3,4 +3,5 @@ Flint Shards are required to create most crude tools, including a fire starter. 
 ![Flint Shards being created](https://github.com/alcatrazEscapee/no-tree-punching/blob/dev/img/wiki/flint_shards.png)
 
 **Config Options:**
+
 `FLINT_CHANCE = 0.4` Chance for flint knapping to be successful.
