@@ -26,7 +26,7 @@ A number of recipes have been removed or changed. These include: All wooden and 
 
 `RUSTIC_STONE_REPLACE`: Option to add Slate cobblestone, and force Slate to drop rocks.
 
-'STONE_DROPS_ROCKS': Option for Stone, Andesite, Diorite and Granite to drop rocks.
+`STONE_DROPS_ROCKS`: Option for Stone, Andesite, Diorite and Granite to drop rocks.
 
 `WOOD_RECIPE_DISABLE`: Disables log -> wood -> stick recipes.
 
