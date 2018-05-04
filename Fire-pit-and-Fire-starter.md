@@ -7,3 +7,13 @@ Fire pits give off light when lit. While lit, they will constantly try and burn 
 ![Image of fire pit GUI burning torches](https://github.com/alcatrazEscapee/no-tree-punching/blob/master/img/wiki/fire_pit_gui.png)
 
 A fire pit can be extinguished by right clicking on it with a piece of sand, or by exposure to rain. A fire pit can be re-lit by right clicking on it with a fire starter, but this requires the fire pit to have some fuel in its fuel slot before it will re-light.
+
+**Config Options**
+
+`FIRE_CHANCE = 0.5`: Chance for the fire starter to start a fire
+
+`COOK_MULT = 400`: Duration (in ticks) for fire pit recipes added by the furnace
+
+`FUEL_MULT = 10`: Modifier for how much longer fuel lasts in a fire pit vs. a furnace
+
+`FUEL_MAX = 800`: Maximum duration (in ticks) for a fuel to be used by a fire pit (Log = 300, Coal = 1600)
