@@ -1,7 +1,7 @@
 No Tree Punching adds a few new blocks and items aimed at getting you through the early game.
 
 ### Blocks
-* Loose Rocks
+* [Loose Rocks](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Loose-Rocks)
 * [Fire pit](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Fire-pit-and-Fire-starter)
 
 ### Cobblestone Varieties
@@ -19,5 +19,5 @@ No Tree Punching adds a few new blocks and items aimed at getting you through th
 ### Items
 * Plant Fibers
 * Plant String
-* Rocks (all stone types)
+* [Rocks](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Loose-Rocks)
 * [Flint Shards](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Flint-Shards)
