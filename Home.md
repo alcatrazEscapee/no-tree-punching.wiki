@@ -14,15 +14,13 @@ The first thing you will want to cut is some rocks, to make more flint shards. W
 
 With a crafting table you can make yourself a crude shovel and pickaxe, and prepare to go mining. Note that stone will break into smaller stone pieces, which you need to piece back together to make cobblestone. You can also make a cozy firepit, made by tossing three sticks, plant string, and a log and clicking and holding with a fire starter. These can be used to cook food, and also make easy torches.
 
-## Features
+## Main Features
 
- - Blocks must be broken with the correct tool to get a drop
- - Blocks will take longer when not broken with the correct tool
- - Metal pickaxes will drop items from dirt type materials
-
- - Adds Crude Pickaxe, Shovel, and Axe
- - Adds Saws, and Mattocks
- - Firestarter and Firepit
+ - Blocks broken without the correct tool will take longer and not drop anything
+ - Adds Flint Tools, Copper, Bronze and Steel tools if another mod adds the metals
+ - Adds Saws, Mattocks and Knives.
+ - A Fire starter and Fire pit
+ - A Charcoal pit, log piles, and a charcoal forge
  - Cobblestone for all the stone variants, including those from Quark and Rustic
- - Stones will appear based on the underground material (ideally used with Quark revamped stone gen or similar)
+ - Loose rocks are found on the surface
 
