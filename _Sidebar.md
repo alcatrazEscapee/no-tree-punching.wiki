@@ -7,7 +7,7 @@
 * [Fire pit](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Fire-pit-and-Fire-starter)
 * [Loose Rocks](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Loose-Rocks)
 
-## New Mechanics / Changes
+## New Mechanics
 * [Vanilla Changes](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Vanilla-Changes)
 * [Charcoal Pit](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Charcoal-Pit)
 
