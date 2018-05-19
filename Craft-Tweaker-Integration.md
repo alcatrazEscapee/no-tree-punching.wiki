@@ -2,12 +2,10 @@ No Tree Punching has craft tweaker support for each of the crafting mechanics it
 
 ### Charcoal Forge
 
-```
-import mods.notreepunching.Forge;
-
-Forge.add(IItemStack input, IItemStack output, int temperature);
-Forge.remove(IItemStack output);
-```
+    import mods.notreepunching.Forge;
+    
+    Forge.add(IItemStack input, IItemStack output, int temperature);
+    Forge.remove(IItemStack output);
 
 Temperature can range from 0 (Inactive) to 600 (Active, without surrounding blocks), to 1000 (Active), to 1500 (Active, with bellows (NOT IMPLEMENTED YET))
 
