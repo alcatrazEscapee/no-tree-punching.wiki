@@ -1,8 +1,8 @@
 ![No Tree Punching Banner Image](https://github.com/alcatrazEscapee/no-tree-punching/blob/dev/img/icon/banner.png)
 
-This is a minecraft mod meant to add a little more believability to your first few minutes of minecraft play. It also adds the extra challenge that when you break a block with the wrong tool, it takes much longer to mine, and won't drop anything. Two new tools, Knives and Mattocks are added to help deal with this requirement.
+This is a minecraft mod meant to add a little more believability to your first few minutes of minecraft play. Discover crude flint tools, campfires, charcoal pits and forges, new tools and items, and more.
 
-Documentation for how to begin a new world can be found in JEI, under the information tab. All recipes and mechanics should be mentioned there.
+This mod uses JEI's information feature as a method of documentation, as well as the online wiki. It includes full JEI recipe viewing support, as well as Craft Tweaker integration for custom recipe changes.
 
 ## Getting Started
 
