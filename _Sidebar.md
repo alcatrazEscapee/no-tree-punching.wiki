@@ -12,3 +12,7 @@
 * [Vanilla Changes](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Vanilla-Changes)
 * [Charcoal Pit](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Charcoal-Pit)
 
+## For Pack Makers:
+
+* [CraftTweaker Integration](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Craft-Tweaker-Integration)
+
