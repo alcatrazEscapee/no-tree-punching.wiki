@@ -47,3 +47,5 @@ import mods.notreepunching.BlastFurnace;
 BlastFurnace.add(IIngredient input, IItemStack output);
 BlastFurnace.remove(IItemStack input);
 ```
+
+Blast furnace temperature will range from 800 (minimum) to 1400 (maximum), where the amount of charcoal above the blast furnace, as well as the presence of bellows increase the temperature. Steel recipes all require 1050, which equates to an almost max size structure without bellows, or any structure with bellows.
