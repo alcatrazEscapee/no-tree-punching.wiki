@@ -11,7 +11,7 @@
 * Grindstone
 * [Knives](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Knives)
 * [Loose Rocks](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Loose-Rocks)
-* Plant Fibers / String
+* [Plant Fibers / String](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Plant-Fibers)
 * Steel Ingots
 * Tin Ore / Ingots
 * Tuyere
