@@ -14,7 +14,7 @@
 * [Plant Fibers / String](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Plant-Fibers)
 * Steel Ingots
 * Tin Ore / Ingots
-* Tuyere
+* [Tuyere](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Tuyere)
 * [Wooden Gear](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Wooden-Gear)
 
 ## New Mechanics
