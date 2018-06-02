@@ -1,0 +1,1 @@
+Wooden gears are crafting ingredients for a number of other blocks, including the bellows, grindstone, and grind wheel.
