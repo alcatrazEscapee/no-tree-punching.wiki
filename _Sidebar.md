@@ -15,7 +15,7 @@
 * Steel Ingots
 * Tin Ore / Ingots
 * Tuyere
-* Wooden Gear
+* [Wooden Gear](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Wooden-Gear)
 
 ## New Mechanics
 * New Armor Types
