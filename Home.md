@@ -17,10 +17,10 @@ With a crafting table you can make yourself a crude shovel and pickaxe, and prep
 ## Main Features
 
  - Blocks broken without the correct tool will take longer and not drop anything
- - Adds Flint Tools, Copper, Bronze and Steel tools if another mod adds the metals
+ - Adds Flint, Copper, Bronze and Steel tools.
  - Adds Saws, Mattocks and Knives.
- - A Fire starter and Fire pit
+ - Fire starter and a Fire pit
  - A Charcoal pit, log piles, and a charcoal forge
- - Cobblestone for all the stone variants, including those from Quark and Rustic
- - Loose rocks are found on the surface
+ - Grindstone, Bellows, and a Blast Furnace
+ - Loose rocks on the surface, and Copper and Tin Ores underground
 
