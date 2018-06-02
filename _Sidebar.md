@@ -2,7 +2,7 @@
 
 ## New Blocks and Items
 * Bellows
-* Blast Furnace
+* [Blast Furnace](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Blast-Furnace)
 * [Charcoal Forge](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Charcoal-Forge)
 * Copper Ore / Ingots
 * [Flint Shards](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Flint-Shards)
