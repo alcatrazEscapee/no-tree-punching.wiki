@@ -1,7 +1,7 @@
 ### [Home](https://github.com/alcatrazEscapee/no-tree-punching/wiki)
 
 ## New Blocks and Items
-* Bellows
+* [Bellows](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Bellows)
 * [Blast Furnace](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Blast-Furnace)
 * [Charcoal Forge](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Charcoal-Forge)
 * Copper Ore / Ingots
