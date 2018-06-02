@@ -1,10 +1,10 @@
-No Tree Punching has craft tweaker support for each of the crafting mechanics it has currently implemented. Syntax is below
+No Tree Punching has craft tweaker support for each of the crafting mechanics it has currently implemented. Syntax is below. Note that where `IIngredient` is used, the recipe can support ore dictionary ingredients, such as `<ore:ingotIron>`, and where `IItemStack` is used, the ingredient must be an item stack, such as `<minecraft:iron_ingot>`
 
 ### Charcoal Forge
 ```
 import mods.notreepunching.Forge;
     
-Forge.add(IItemStack input, IItemStack output, int temperature);
+Forge.add(IIngredient input, IItemStack output, int temperature);
 Forge.remove(IItemStack output);
 ```
 
@@ -29,3 +29,21 @@ Knife.remove(IItemStack input);
 ```
 
 Note that Knife recipes are removed via the input item, as that is the unique entry. Support for adding multiple outputs will be added in a later update.
+
+### Grindstone
+
+```
+import mods.notreepunching.Grindstone;
+
+Grindstone.add(IIngredient input, IItemStack output);
+Grindstone.remove(IItemStack output);
+```
+
+### Blast Furnace
+
+```
+import mods.notreepunching.BlastFurnace;
+
+BlastFurnace.add(IIngredient input, IItemStack output);
+BlastFurnace.remove(IItemStack input);
+```
