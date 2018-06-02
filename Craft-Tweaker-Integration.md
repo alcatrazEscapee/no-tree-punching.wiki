@@ -44,7 +44,7 @@ Grindstone.remove(IItemStack output);
 ```
 import mods.notreepunching.BlastFurnace;
 
-BlastFurnace.add(IIngredient input, IItemStack output);
+BlastFurnace.add(IIngredient input, IItemStack output, int temperature);
 BlastFurnace.remove(IItemStack input);
 ```
 
