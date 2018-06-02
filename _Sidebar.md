@@ -1,18 +1,32 @@
 ### [Home](https://github.com/alcatrazEscapee/no-tree-punching/wiki)
 
 ## New Blocks and Items
+* Bellows
+* Blast Furnace
 * [Charcoal Forge](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Charcoal-Forge)
+* Copper Ore / Ingots
 * [Flint Shards](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Flint-Shards)
 * [Flint (Crude) Tools](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Flint-(Crude)-Tools)
 * [Fire pit](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Fire-pit-and-Fire-starter)
+* Grindstone
 * [Knives](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Knives)
 * [Loose Rocks](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Loose-Rocks)
+* Plant Fibers / String
+* Steel Ingots
+* Tin Ore / Ingots
+* Tuyere
+* Wooden Gear
 
 ## New Mechanics
-* [Vanilla Changes](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Vanilla-Changes)
+* New Armor Types
 * [Charcoal Pit](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Charcoal-Pit)
+* Steel Metalworking
+* New Tools Types
+* [Vanilla Changes](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Vanilla-Changes)
 
-## For Pack Makers:
+## Compatability:
 
+* Compatibility Features
+* JEI Integration
 * [CraftTweaker Integration](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Craft-Tweaker-Integration)
 
