@@ -1,4 +1,4 @@
-![No Tree Punching Banner Image](https://github.com/alcatrazEscapee/no-tree-punching/blob/master/img/icon/banner.png)
+![No Tree Punching Banner Image](https://github.com/alcatrazEscapee/no-tree-punching/blob/1.12-1.0.0/img/icon/banner.png)
 
 This is a minecraft mod meant to add a little more believability to your first few minutes of minecraft play. Discover crude flint tools, campfires, charcoal pits and forges, new tools and items, and more.
 
