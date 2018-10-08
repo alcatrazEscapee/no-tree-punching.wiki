@@ -4,6 +4,6 @@ Throw one log, three sticks, and one piece of kindling (grass string, paper, etc
 
 A fire pit
 
-![fire pit](https://github.com/alcatrazEscapee/no-tree-punching/blob/1.12-1.0.0/src/main/resources/assets/notreepunching/textures/guide/fire_pit.png)
+![fire pit](https://github.com/alcatrazEscapee/no-tree-punching/blob/1.12-2.0.0/src/main/resources/assets/notreepunching/textures/guide/fire_pit.png)
 
 To make torches using a fire pit, just right click the fire pit with a stick. It will be consumed and create two torches in its place.

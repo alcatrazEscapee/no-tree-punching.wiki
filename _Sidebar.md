@@ -1,12 +1,12 @@
 ### [Home](https://github.com/alcatrazEscapee/no-tree-punching/wiki/)
 
-##Introduction
+## Introduction
 * [Overview](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Overview)
 * [Block-Breaking](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Block-Breaking)
 * [World-Generation](https://github.com/alcatrazEscapee/no-tree-punching/wiki/World-Generation)
 * [Mechanics](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Mechanics)
 
-##Early Game
+## Early Game
 * [Sticks](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Sticks)
 * [Stones](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Stones)
 * [Knapping](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Knapping)
@@ -16,14 +16,14 @@
 * [Wood-Chopping](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Wood-Chopping)
 * [Fire-pit](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Fire-pit)
 
-##Tools
+## Tools
 * [Flint-Tools](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Flint-Tools)
 * [Knives](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Knives)
 * [Saws](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Saws)
 * [Mattocks](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Mattocks)
 * [Fire-Starter](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Fire-Starter)
 
-##Pottery
+## Pottery
 * [Introduction](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Introduction)
 * [Clay-Bricks](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Clay-Bricks)
 * [Large-Vessel](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Large-Vessel)
