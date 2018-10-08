@@ -1,26 +1,19 @@
-![No Tree Punching Banner Image](https://github.com/alcatrazEscapee/no-tree-punching/blob/1.12-1.0.0/img/icon/banner.png)
+This is a minecraft mod meant to add a little more believability to your first few minutes of minecraft play. A lot of the features are inspired by Terra Firma Craft for 1.7.10.  It adds a few new mechanics, a bit of world gen, and changes the way blocks are broken.
 
-This is a minecraft mod meant to add a little more believability to your first few minutes of minecraft play. Discover crude flint tools, campfires, charcoal pits and forges, new tools and items, and more.
-
-This mod uses JEI's information feature as a method of documentation, as well as the online wiki. It includes full JEI recipe viewing support, as well as Craft Tweaker integration for custom recipe changes.
-
-## Getting Started
-
-When starting a new world, there are a few tasks you will need to complete. Find and punch some gravel to get flint by a river or lake, pick up some rocks lying on the ground, and break leaves to get some sticks, and also find some exposed stone. This is all you will need to get started.
-
-Start right clicking your flint on a piece of stone. Eventually it might break into flint shards, which you can use to craft a flint knife. Knives can be used for two main things: They can cut plant material for extra drops (Leaves drop more sticks, and long grass can drop plant fibers). They can also be used to cut items down. To cut an item, hold a knife in one hand and the item to be cut in the other, and then right click.
-
-The first thing you will want to cut is some rocks, to make more flint shards. With sticks, flint, and some plant fibers you can now make a crude axe. Now you can gather some logs. To cut logs down into planks, or more sticks, you have to use your axe in the crafting grid.
-
-With a crafting table you can make yourself a crude shovel and pickaxe, and prepare to go mining. Note that stone will break into smaller stone pieces, which you need to piece back together to make cobblestone. You can also make a cozy firepit, made by tossing three sticks, plant string, and a log and clicking and holding with a fire starter. These can be used to cook food, and also make easy torches.
+This wiki is directly ported from the in-game guidebook, provided by GuideAPI. The guidebook also includes crafting and furnace recipes for most items referenced in the book.
 
 ## Main Features
 
- - Blocks broken without the correct tool will take longer and not drop anything
- - Adds Flint, Copper, Bronze and Steel tools.
- - Adds Saws, Mattocks and Knives.
- - Fire starter and a Fire pit
- - A Charcoal pit, log piles, and a charcoal forge
- - Grindstone, Bellows, and a Blast Furnace
- - Loose rocks on the surface, and Copper and Tin Ores underground
+- Blocks broken without the correct tool will take longer and not drop anything
+- Adds Flint tools of all kinds.
+- Adds Saws, Mattocks and Knives, in both vanilla materials and config-enabled modded metals
+- A few in-world and player crafting mechanics.
+- Fire starter and a fire pit
+- Loose rocks that are found on the surface.
 
+### Compatibility Features
+
+ - This mod requires [AlcatrazCore](https://minecraft.curseforge.com/projects/alcatrazcore) v1.0.0+
+ - This mod has a guidebook. To use the guidebook, it requires [GuideAPI](https://minecraft.curseforge.com/projects/guide-api)
+ - JEI Support: All fire pit and knife recipes are recognized by JEI.
+ - Craft Tweaker Support: Both the Fire pit and the Knife can have recipes added and removed via craft tweaker. Syntax can be found [here](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Craft-Tweaker-Integration)
