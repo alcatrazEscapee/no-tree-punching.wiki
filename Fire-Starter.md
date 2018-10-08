@@ -1,0 +1,1 @@
+The fire starter is a simple form of flint and steel. Right click and hold while pointing at a block, and you should see smoke particles appear. After a second, the block might light on fire. The fire starter can also be used to create or re-light a fire pit.

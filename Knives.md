@@ -1,3 +1,1 @@
-Knives are one of the new tool types. They function as low damage swords, and as basic cutting tools. They have a speed modifier against blocks such as leaves, and will drop extra items when breaking plant type blocks: Leaves have roughly twice the chance to drop sticks, Tall grass will drop plant fibers.
-
-Knives can also be used to cut material down. To cut something, hold a knife in one hand, the item you want to cut in the other, and then right click. If the object is a valid knife recipe, it will be cut, and the resultant item(s) will drop on the ground. Use JEI to see the full list of items that can be cut with a knife.
+Knives are a new type of tool. They can be used to cut material, shear sheep, harvest tall grass, and as a weak weapon. To cut an item using a knife, hold it in one hand, and the item you need to cut in the other hand. Right click once, and the item will be cut.

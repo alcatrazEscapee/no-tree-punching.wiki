@@ -1,0 +1,1 @@
+Any axe can be used to chop wood into smaller parts. It is not very effective, and it is even less effective with a flint hatchet. Place a log on a solid surface (not a wooden one) and right click. After a few tries, the log will break into planks. You can also chop planks into sticks.

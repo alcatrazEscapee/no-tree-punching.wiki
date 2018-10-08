@@ -1,0 +1,1 @@
+Flint tools are the new lowest tier of tools, as both wooden and stone tools have been removed. There are five tools: the Knife, Hatchet, Pickaxe, Hoe and Shovel. All are crafted with flint shards, sticks, and a binding material (string or plant string)

@@ -1,0 +1,1 @@
+Loose rocks are found lying in the world. They come in different variants: Stone, Andesite, Granite, Diorite and Sandstone. Break or right click them to pick them up. Rocks will also drop when you break stone and its variants. You can craft them into various cobblestones.
