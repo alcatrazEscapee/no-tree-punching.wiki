@@ -14,7 +14,7 @@ NoTreePunching.addKnifeGrassDrop(IItemStack drop);
 ```
 import mods.notreepunching.FirePit;
 
-Firepit.add(IItemStack input, IItemStack output);
+Firepit.add(IIngredient input, IItemStack output);
 Firepit.remove(IItemStack output);
 ```
 
@@ -23,8 +23,8 @@ Firepit.remove(IItemStack output);
 ```
 import mods.notreepunching.Knife;
 
-Knife.add(IItemStack input, IItemStack output);
-Knife.remove(IItemStack input);
+Knife.add(IIngredient input, IItemStack outputs...);
+Knife.remove(IIngredient input);
 ```
 
-Note that Knife recipes are removed via the input item, as that is the unique entry.
+Note that Knife recipes are removed via the input item / ore entry, as that is the unique entry. You can also specify multiple outputs for knife recipes.
