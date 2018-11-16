@@ -14,8 +14,8 @@ NoTreePunching.addKnifeGrassDrop(IItemStack drop);
 ```
 import mods.notreepunching.FirePit;
 
-Firepit.add(IIngredient input, IItemStack output);
-Firepit.remove(IItemStack output);
+FirePit.add(IIngredient input, IItemStack output);
+FirePit.remove(IItemStack output);
 ```
 
 ### Knife Cutting
