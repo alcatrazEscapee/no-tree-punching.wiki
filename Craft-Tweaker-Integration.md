@@ -7,6 +7,10 @@ import mods.notreepunching.NoTreePunching;
 
 // This adds an item to a list. The actual drop is selected from this list at random.
 NoTreePunching.addKnifeGrassDrop(IItemStack drop);
+
+// This adds a log -> wood plank mapping. This will be used for wood chopping. Technically any item stack is supported, but it will only function with axes and make a wood chopping sound.
+// Pack makers: this should only be used if you 
+NoTreePunching.addWoodChoppingRecipe(IItemStack input, IItemStack output);
 ```
 
 ### Firepit
