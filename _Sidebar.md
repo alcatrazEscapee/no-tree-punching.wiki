@@ -2,14 +2,14 @@
 
 ## General
 
-- [Knapping](/Knapping)
-- [Fire Starter](/FireStarter)
-- [Pottery](/Pottery)
-- [World Generation](/WorldGeneration)
+- [Knapping](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Knapping)
+- [Fire Starter](https://github.com/alcatrazEscapee/no-tree-punching/wiki/FireStarter)
+- [Pottery](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Pottery)
+- [World Generation](https://github.com/alcatrazEscapee/no-tree-punching/wiki/WorldGeneration)
 
 ## Tools
 
-- [Flint Tools](/FlintTools)
-- [Knives](/Knives)
-- [Saws](/Saws)
-- [Mattocks](/Mattocks)
+- [Flint Tools](https://github.com/alcatrazEscapee/no-tree-punching/wiki/FlintTools)
+- [Knives](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Knives)
+- [Saws](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Saws)
+- [Mattocks](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Mattocks)

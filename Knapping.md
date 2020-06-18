@@ -1,4 +1,6 @@
-In order to create flint shards, nessecary for [flint tools](/FlintTools), flint must be knapped. In order to do this, a piece of flint, and a stone type block is required. Simply right click the flint on the stone - you will hear a tap as you bash the flint on the rock. Keep knapping, and flint will be consumed, with a chance to produce two flint shards.
+In order to create flint shards, necessary for [flint tools](./FlintTools), flint must be knapped. In order to do this, a piece of flint, and a stone type block is required. Simply right click the flint on the stone - you will hear a tap as you bash the flint on the rock. Keep knapping, and flint will be consumed, with a chance to produce two flint shards.
+
+![Knapping In Action](https://github.com/alcatrazEscapee/no-tree-punching/blob/1.15.x/img/knapping.png?raw=true)
 
 ### Configuration
 
