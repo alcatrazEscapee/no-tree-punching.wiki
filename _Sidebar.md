@@ -2,6 +2,7 @@
 
 ## General
 
+- [Block Breaking](https://github.com/alcatrazEscapee/no-tree-punching/wiki/BlockBreaking)
 - [Knapping](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Knapping)
 - [Fire Starter](https://github.com/alcatrazEscapee/no-tree-punching/wiki/FireStarter)
 - [Pottery](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Pottery)

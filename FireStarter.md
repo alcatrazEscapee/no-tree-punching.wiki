@@ -11,7 +11,7 @@ The fire starter can also be used to relight a campfire, or light fires in the s
 
 The fire starter needs one item matching the item tag `notreepunching:fire_starter_logs`, and three items matching the item tag `notreepunching:fire_starter_kindling` in order to light a campfire.
 
-The fire starter has one configuration option:
+The fire starter has one **Server** config option:
 
 ```toml
 # The chance for a fire starter to start fires
