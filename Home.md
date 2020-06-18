@@ -1,21 +1,24 @@
-![No Tree Punching Banner Image](https://github.com/alcatrazEscapee/no-tree-punching/blob/1.12-2.0.0/src/main/resources/assets/banner.png)
+![No Tree Punching Banner Image](/img/banner.png)
 
-This is a minecraft mod meant to add a little more believability to your first few minutes of minecraft play. A lot of the features are inspired by Terra Firma Craft for 1.7.10.  It adds a few new mechanics, a bit of world gen, and changes the way blocks are broken.
+This is a minecraft mod meant to add a little more believability to your first few minutes of minecraft play. It was initially inspired by features from TerraFirmaCraft, but has since been refocused around the titular idea:
 
-This wiki is directly ported from the in-game guidebook, provided by GuideAPI. The guidebook also includes crafting and furnace recipes for most items referenced in the book.
+**Blocks don't drop anything if broken with the incorrect tool.**
 
-## Main Features
+In order to cope with this, there are several new features:
 
-- Blocks broken without the correct tool will take longer and not drop anything
-- Adds Flint tools of all kinds.
-- Adds Saws, Mattocks and Knives, in both vanilla materials and config-enabled modded metals
-- A few in-world and player crafting mechanics.
-- Fire starter and a fire pit
-- Loose rocks that are found on the surface.
+- [Rocks](./WorldGeneration) are found on the ground and can be picked up without a tool.
+- Leaves can be harvested without a tool for sticks (this is a vanilla feature, but will be very important here).
+- Gravel can be mined without a tool, and enables you to acquire flint.
+- Flint can be [knapped](./Knapping) on an exposed stone surface, obtaining flint shards.
+- A [flint knife](./FlintTools) can now be crafted, allowing you to harvest plant materials for plant fibers and craft plant string.
+- A [flint axe](./FlintTools) can enable you to collect wood and build a crafting table.
+- A [flint pickaxe, hoe, shovel](./FlintTools) will serve as early game tools, while you can create a [macuahuitl](./FlintTools) for a good early game weapon.
 
-### Compatibility Features
+Later on in the game, there are also a couple other additions and changes which fit the stylistic theme of this mod:
 
- - This mod requires [AlcatrazCore](https://minecraft.curseforge.com/projects/alcatrazcore) v1.0.0+
- - This mod has a guidebook. To use the guidebook, it requires [GuideAPI](https://minecraft.curseforge.com/projects/guide-api)
- - JEI Support: All fire pit and knife recipes are recognized by JEI.
- - Craft Tweaker Support: Both the Fire pit and the Knife can have recipes added and removed via craft tweaker. Syntax can be found [here](https://github.com/alcatrazEscapee/no-tree-punching/wiki/Craft-Tweaker-Integration)
+- Vanilla recipes for wooden and stone tools have been removed.
+- The vanilla campfire recipe has been removed, and instead can be created by using a [fire starter](./FireStarter).
+- [Pottery](./Pottery) can be created using a clay tool on a block of clay, forming it to shape before firing it in a campfire or a furnace.
+- [Knives](./Knives) are a new tool available in all vanilla tool materials, and can be used as weak swords, as a crafting tool, or a plant harvester.
+- [Saws](./Saws) are weaker axes which can be used as crafting items, and are essential for converting wood into planks and planks into sticks.
+- [Mattocks](./Mattocks) are the ultimate all-in-one tool. They can mine blocks as if they were a shovel or axe, can strip wood like an axe, till grass like a hoe, and make paths like a shovel. (The latter two functions sometimes conflict and can be chosen by sneaking)

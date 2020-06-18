@@ -1,1 +1,0 @@
-In addition to the world gen and breaking changes, No Tree Punching adds a few new mechanics and devices. It adds knapping to get flint tools and a log chopping mechanic to chop logs into smaller pieces. NTP also adds a fire pit, a basic pottery system, and more. Enjoy!

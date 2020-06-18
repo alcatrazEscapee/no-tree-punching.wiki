@@ -1,1 +1,0 @@
-Knives are a new type of tool. They can be used to cut material, shear sheep, harvest tall grass, and as a weak weapon. To cut an item using a knife, hold it in one hand, and the item you need to cut in the other hand. Right click once, and the item will be cut.

@@ -1,1 +1,0 @@
-Saws are an advanced woodworking tool. They can function as an axe, but are most useful for crafting logs into planks, and planks into sticks. They give 4 planks per log and 2 sticks per plank this way.

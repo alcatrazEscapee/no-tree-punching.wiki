@@ -1,3 +1,0 @@
-Plant Fibers are pieces of grass or other plants that are used to make a weak string. Three plant fibers will create one plant string in the crafting grid. This string is used to make crude tools. It can also be used in place of string in many recipes.
-
-Plant fibers can be gathered by breaking tall grass, and double tall grass, with any knife. They can also be created from many other forms of plant matter by cutting them with a knife. (See Knife Cutting)
