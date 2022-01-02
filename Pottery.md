@@ -14,7 +14,7 @@ The large vessel is a inventory which can hold 15 items (slightly less than a ch
 
 #### (Ceramic) Small Vessel
 
-The small vessel is a handheld inventory which can hold 9 items. It can be opened by right clicking with it in your hand. It cannot store any items which themselves store an inventory, same as the large vessel.
+The small vessel is a handheld inventory which can hold nine items. It can be opened by right clicking with it in your hand. It cannot store any items which themselves store an inventory, same as the large vessel.
 
 #### (Ceramic) Bucket
 
@@ -29,3 +29,12 @@ The vanilla crafting recipe for the flower pot has been removed, instead it must
 The list of items which is not allowed in the large vessel is the item tag `notreepunching:large_vessel_blacklist`.
 The list of items which is not allowed in the small vessel is the item tag `notreepunching:small_vessel_blacklist`.
 The list of fluids which can be picked up by the ceramic bucket is the fluid tag `notreepunching:ceramic_bucketable`.
+
+Finally, the sequence of blocks made by the clay tool can be customized in the **Server** config:
+
+```toml
+# The sequence of blocks that can be created with the clay tool.
+# When the clay tool is used, if the block is present in this list, it may be converted to the next block in the list
+# If the next block is minecraft:air, the block will be destroyed (the clay tool will never try and convert air into something)
+potteryBlockSequences = ["minecraft:clay", "notreepunching:clay_worked", "notreepunching:clay_large_vessel", "notreepunching:clay_small_vessel", "notreepunching:clay_bucket", "notreepunching:clay_flower_pot", "minecraft:air"]
+```

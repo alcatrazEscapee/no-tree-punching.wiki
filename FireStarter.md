@@ -19,9 +19,9 @@ The fire starter has three **Server** config options, which can control it's all
 # The chance for a fire starter to start fires
 fireStarterFireStartChance = 0.3
 
-#If the fire starter can be used to make a campfire (with one '#notreepunching:fire_starter_logs' and three '#notreepunching:fire_starter_kindling'
+# If the fire starter can be used to make a campfire (with one '#notreepunching:fire_starter_logs' and three '#notreepunching:fire_starter_kindling'
 fireStarterCanMakeCampfire = true
 
-#If the fire starter can be used to make a soul campfire (with one '#notreepunching:fire_starter_logs', three '#notreepunching:fire_starter_kindling', and one '#notreepunching:fire_starter_soul_fire_catalyst'
+# If the fire starter can be used to make a soul campfire (with one '#notreepunching:fire_starter_logs', three '#notreepunching:fire_starter_kindling', and one '#notreepunching:fire_starter_soul_fire_catalyst'
 fireStarterCanMakeSoulCampfire = true
 ```
