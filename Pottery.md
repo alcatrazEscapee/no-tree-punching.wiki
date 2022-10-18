@@ -30,7 +30,7 @@ The list of items which is not allowed in the large vessel is the item tag `notr
 The list of items which is not allowed in the small vessel is the item tag `notreepunching:small_vessel_blacklist`.
 The list of fluids which can be picked up by the ceramic bucket is the fluid tag `notreepunching:ceramic_bucketable`.
 
-Finally, the sequence of blocks made by the clay tool can be customized in the **Server** config:
+Finally, the sequence of blocks made by the clay tool can be customized in the config:
 
 ```toml
 # The sequence of blocks that can be created with the clay tool.
