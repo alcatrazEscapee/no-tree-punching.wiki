@@ -14,7 +14,7 @@ There are two block tags which influence if blocks can be broken, and if they wi
 - `notreepunching:always_breakable` lists all blocks that are always able to be broken regardless of tool.
 - `notreepunching:always_drops` lists all blocks that will always drop items, regardless of tool.
 
-There are three **Server** configuration options that affect these rules (and can be used to effectively disable them):
+There are three configuration options that affect these rules (and can be used to effectively disable them):
 
 ```toml
 # Makes blocks take forever to mine if using the wrong tool
