@@ -25,7 +25,7 @@ Later on in the game, there are also a couple other additions and changes which 
 
 **A note on versioning**
 
-This wiki was updated for the currently supported **Minecraft 1.16.x** version of No Tree Punching. It may not be accurate for past versions of the game. 
+This wiki was updated for the currently supported **Minecraft 1.18.x** version of No Tree Punching. It may not be accurate for past versions of the game. 
 
 I hope you enjoy :)
 
