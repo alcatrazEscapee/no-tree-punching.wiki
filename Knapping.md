@@ -6,7 +6,7 @@ In order to create flint shards, necessary for [flint tools](./FlintTools), flin
 
 Any item under the item tag `notreepunching:flint_knappable` can be knapped into two flint shards.
 
-There are two configuration options, present in the **Server** config:
+There are two configuration options relevant to this behavior:
 
 ```toml
 # The chance to consume a piece of flint when knapping
