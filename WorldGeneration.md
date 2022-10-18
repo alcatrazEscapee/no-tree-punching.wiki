@@ -15,7 +15,7 @@ In 1.16, you can add the loose rocks feature to world gen using a [Datapack](htt
 }
 ```
 
-By default, No Tree Punching will add this feature to all biomes with a category that is **not** ocean, end, or nether. This can be disabled with the following **Common** config options:
+By default, No Tree Punching will add this feature to all biomes with a category that is **not** ocean, end, or nether. This can be disabled with the following config options:
 
 ```toml
 #Enables loose rock world gen added automatically to biomes.
