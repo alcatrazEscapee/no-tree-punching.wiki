@@ -13,7 +13,7 @@ In order to create a soul campfire, in addition to the above steps, throw a sing
 
 The fire starter needs one item matching the item tag `notreepunching:fire_starter_logs`, and three items matching the item tag `notreepunching:fire_starter_kindling` in order to light a campfire. In addition, if a single item matching the item tag `notreepunching:fire_starter_soul_fire_catalyst` is present, it will create a soul campfire instead.
 
-The fire starter has three **Server** config options, which can control it's allowed behaviors:
+The fire starter has three config options, which can control it's allowed behaviors:
 
 ```toml
 # The chance for a fire starter to start fires
